@@ -1,0 +1,17 @@
+{
+    "1": {
+        "rack": "Rack-12",
+        "pdu": "PDU-Left",
+        "circuit": "C1"
+    },
+    "2": {
+        "rack": "Rack-12",
+        "pdu": "PDU-Left",
+        "circuit": "C2"
+    },
+    "3": {
+        "rack": "Rack-12",
+        "pdu": "PDU-Left",
+        "circuit": "C3"
+    }
+}

@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "baseline_records": 3,
+    "new_records": 3,
+    "baseline_issues": 0,
+    "comparison_issues": 8
+  },
+  "baseline_issues": [],
+  "comparison_issues": [
+    "OID indexing/phase mapping drift detected:",
+    "  - OID 1.3.6.1.4.1.1000.1.1.1.1 drifted: baseline(index=1, phase=A) -> new(index=3, phase=C)",
+    "  - OID 1.3.6.1.4.1.1000.1.1.1.2 drifted: baseline(index=2, phase=B) -> new(index=1, phase=A)",
+    "  - OID 1.3.6.1.4.1.1000.1.1.1.3 drifted: baseline(index=3, phase=C) -> new(index=2, phase=B)",
+    "Table index remapping detected:",
+    "  - Index 1 remapped: baseline(oid=1.3.6.1.4.1.1000.1.1.1.1, phase=A) -> new(oid=1.3.6.1.4.1.1000.1.1.1.2, phase=A)",
+    "  - Index 2 remapped: baseline(oid=1.3.6.1.4.1.1000.1.1.1.2, phase=B) -> new(oid=1.3.6.1.4.1.1000.1.1.1.3, phase=B)",
+    "  - Index 3 remapped: baseline(oid=1.3.6.1.4.1.1000.1.1.1.3, phase=C) -> new(oid=1.3.6.1.4.1.1000.1.1.1.1, phase=C)"
+  ],
+  "baseline_enriched": [
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.1",
+      "index": 1,
+      "phase": "A",
+      "voltage": 230.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C1"
+    },
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.2",
+      "index": 2,
+      "phase": "B",
+      "voltage": 231.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C2"
+    },
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.3",
+      "index": 3,
+      "phase": "C",
+      "voltage": 229.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C3"
+    }
+  ],
+  "new_enriched": [
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.2",
+      "index": 1,
+      "phase": "A",
+      "voltage": 230.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C1"
+    },
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.3",
+      "index": 2,
+      "phase": "B",
+      "voltage": 233.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C2"
+    },
+    {
+      "oid": "1.3.6.1.4.1.1000.1.1.1.1",
+      "index": 3,
+      "phase": "C",
+      "voltage": 220.0,
+      "rack": "Rack-12",
+      "pdu": "PDU-Left",
+      "circuit": "C3"
+    }
+  ]
+}
